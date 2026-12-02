@@ -189,7 +189,9 @@ class Engine:
                        else order["qty"])
             cid = order.get("client_id") or "c%d" % self.next_id
             self.next_id += 1
-            amount = written
+            # Wire amounts are U64 decimal strings (protocol.schema.json);
+            # the harness reads them as BigInt, so coerce here too.
+            amount = int(written)
             reject = None
             if index >= MAX_ORDERS_PER_BAR:
                 reject = "max_orders_per_bar"

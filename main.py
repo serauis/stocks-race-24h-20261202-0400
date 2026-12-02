@@ -179,7 +179,7 @@ class Bot:
             self.order_no += 1
             orders.append({
                 "side": "buy", "symbol": symbol,
-                "notional_quote_units": int(notional),
+                "notional_quote_units": str(int(notional)),
                 "max_slippage_bps": cfg["max_slippage_bps"],
                 "client_id": "b%d-%d" % (seq, self.order_no),
             })
@@ -193,7 +193,7 @@ class Bot:
                 return
             self.order_no += 1
             orders.append({
-                "side": "sell", "symbol": symbol, "qty": int(qty),
+                "side": "sell", "symbol": symbol, "qty": str(int(qty)),
                 "max_slippage_bps": cfg["max_slippage_bps"],
                 "client_id": "s%d-%d" % (seq, self.order_no),
             })
