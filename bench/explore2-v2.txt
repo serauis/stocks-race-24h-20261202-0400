@@ -1,0 +1,12 @@
+P1 gate240>50 tp100 trail150 s12.5 x4        net +1.675793 USD (+1675793 u)  trades 48  rej 0  DD 0.7995%  H1 +3205545 (t32)  H2 -1529752  fees 6534718  | NVDAX:+1944070 QQQX:-4933764 SPYX:-6525 TSLAX:+4672012
+Q1 P1 + range>100bp                          net -1.712187 USD (-1712187 u)  trades 33  rej 245  DD 1.1221%  H1 -580567 (t27)  H2 -1131620  fees 5010101  | NVDAX:-3171324 QQQX:-3123800 SPYX:+0 TSLAX:+4582937
+Q2 P1 + range>150bp                          net -4.680113 USD (-4680113 u)  trades 27  rej 0  DD 1.1335%  H1 -3730083 (t20)  H2 -950030  fees 3997848  | NVDAX:-3174612 QQQX:+0 SPYX:+0 TSLAX:-1505501
+Q3 P1 + range>120bp                          net -1.162220 USD (-1162220 u)  trades 30  rej 8  DD 1.1508%  H1 -3124590 (t22)  H2 +1962370  fees 4251246  | NVDAX:-3175046 QQQX:+0 SPYX:+0 TSLAX:+2012826
+Q4 P1 + addprog50                            net -4.331988 USD (-4331988 u)  trades 31  rej 0  DD 0.9565%  H1 -3356100 (t24)  H2 -975888  fees 4251199  | NVDAX:-3442889 QQQX:-2135780 SPYX:-1338903 TSLAX:+2585584
+Q5 P1 + range120 + addprog50                 net -2.077846 USD (-2077846 u)  trades 19  rej 0  DD 0.9457%  H1 -2971357 (t15)  H2 +893511  fees 2500353  | NVDAX:-3441694 QQQX:+0 SPYX:+0 TSLAX:+1363848
+Q6 range120 tp75 trail100                    net -2.422636 USD (-2422636 u)  trades 33  rej 0  DD 0.9113%  H1 -2247395 (t24)  H2 -175241  fees 4750534  | NVDAX:-2297534 QQQX:+0 SPYX:+0 TSLAX:-125102
+Q7 range120 tp150 trail200                   net -3.381915 USD (-3381915 u)  trades 22  rej 0  DD 1.3331%  H1 -3937165 (t19)  H2 +555250  fees 3496762  | NVDAX:-3987807 QQQX:+0 SPYX:+0 TSLAX:+605892
+Q8 range120 gate>0 tp100 trail150            net -6.554541 USD (-6554541 u)  trades 40  rej 8  DD 1.1507%  H1 -6169523 (t23)  H2 -385018  fees 5479054  | NVDAX:-8566648 QQQX:+0 SPYX:+0 TSLAX:+2012107
+Q9 range120 s25 x2 tp100 trail150            net -11.403741 USD (-11403741 u)  trades 21  rej 0  DD 2.3377%  H1 -10426968 (t16)  H2 -976773  fees 5979310  | NVDAX:-11302727 QQQX:+0 SPYX:+0 TSLAX:-101014
+Q10 range120 no-gate-exit                    net -5.290909 USD (-5290909 u)  trades 30  rej 11  DD 1.1942%  H1 -3817018 (t22)  H2 -1473891  fees 4245941  | NVDAX:-3867996 QQQX:+0 SPYX:+0 TSLAX:-1422913
+Q11 range120 +dip50 tp100 trail150           net -8.568590 USD (-8568590 u)  trades 33  rej 0  DD 1.6741%  H1 -7714536 (t26)  H2 -854054  fees 5233206  | NVDAX:-8434754 QQQX:+0 SPYX:+0 TSLAX:-133836

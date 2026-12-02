@@ -1,0 +1,10 @@
+E1 hourly-mom +100bp trail150            net +2.963188 USD (+2963188 u)  trades 8  rej 0  DD 0.5867%  H1 +4326013 (t6)  H2 -1362825  fees 2010939  | NVDAX:+5359519 QQQX:+0 SPYX:+0 TSLAX:-2396331
+E1b hourly-mom +50bp trail150            net -6.038853 USD (-6038853 u)  trades 30  rej 0  DD 1.5723%  H1 -1126768 (t18)  H2 -4912085  fees 7502164  | NVDAX:+262959 QQQX:-4249109 SPYX:-795047 TSLAX:-1257656
+E1c hourly-mom +150bp trail200           net +3.690472 USD (+3690472 u)  trades 2  rej 0  DD 0.3412%  H1 +3690472 (t2)  H2 +0  fees 503945  | NVDAX:+3690472 QQQX:+0 SPYX:+0 TSLAX:+0
+E2 breakout120 trail150 tp200            net -8.163611 USD (-8163611 u)  trades 16  rej 0  DD 1.9272%  H1 +6976400 (t10)  H2 -15140011  fees 4503418  | NVDAX:-9205727 QQQX:+689685 SPYX:-317058 TSLAX:+669489
+E2b breakout60 trail150 tp150            net -9.945543 USD (-9945543 u)  trades 18  rej 0  DD 2.1348%  H1 +4934253 (t10)  H2 -14879796  fees 4999598  | NVDAX:-9526077 QQQX:+228327 SPYX:-204761 TSLAX:-443032
+E2c breakout240 trail200 tp300           net +3.648223 USD (+3648223 u)  trades 7  rej 0  DD 0.8395%  H1 +8034218 (t7)  H2 -4385995  fees 2508236  | NVDAX:+952308 QQQX:+544506 SPYX:-317584 TSLAX:+2468993
+E3 dip50 tp100 trail100                  net -1.301512 USD (-1301512 u)  trades 8  rej 0  DD 0.6080%  H1 -2168139 (t7)  H2 +866627  fees 1998434  | NVDAX:-3206591 QQQX:+0 SPYX:+0 TSLAX:+1905079
+E3b dip30 tp75 trail75                   net -2.386260 USD (-2386260 u)  trades 20  rej 0  DD 0.7250%  H1 -2653899 (t15)  H2 +267639  fees 4988739  | NVDAX:-4520725 QQQX:+0 SPYX:+0 TSLAX:+2134465
+E3c dip80 tp150 trail150                 net -0.696251 USD (-696251 u)  trades 4  rej 0  DD 0.4499%  H1 -696251 (t4)  H2 +0  fees 1001525  | NVDAX:-696251 QQQX:+0 SPYX:+0 TSLAX:+0
+E3d dip50 tp75 trail200 tr0              net -9.181386 USD (-9181386 u)  trades 8  rej 0  DD 1.1081%  H1 +1393168 (t5)  H2 -10574554  fees 1990455  | NVDAX:-10218594 QQQX:+0 SPYX:+0 TSLAX:+1037208
